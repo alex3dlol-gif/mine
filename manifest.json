@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "mods": [
+    {
+      "name": "alexsmobs-2.1.6-neoforge+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/alexsmobs-2.1.6-neoforge+1.21.1.jar",
+      "sha1": "5cf1746eb1317392cd2f2a2170e0e023ed396645"
+    },
+    {
+      "name": "AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar",
+      "sha1": "c79ab328b2c46068effebdcb3f26e98dc4404cb0"
+    },
+    {
+      "name": "architectury-13.0.11-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/architectury-13.0.11-neoforge.jar",
+      "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1"
+    },
+    {
+      "name": "artifacts-neoforge-13.2.3.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/artifacts-neoforge-13.2.3.jar",
+      "sha1": "8247516201418bda17ef76d5ba02a3d71698477c"
+    },
+    {
+      "name": "Chunky-NeoForge-1.4.23.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/Chunky-NeoForge-1.4.23.jar",
+      "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9"
+    },
+    {
+      "name": "cloth-config-15.0.140-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/cloth-config-15.0.140-neoforge.jar",
+      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+    },
+    {
+      "name": "codxlib-1.5.0-neoforge+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/codxlib-1.5.0-neoforge+1.21.1.jar",
+      "sha1": "b153d72c8a4a41e34e2ac29fec9752d4dc36e0a2"
+    },
+    {
+      "name": "create-1.21.1-6.0.10.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/create-1.21.1-6.0.10.jar",
+      "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353"
+    },
+    {
+      "name": "createaddition-1.6.0.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/createaddition-1.6.0.jar",
+      "sha1": "87b539d41ed238e98b26c607c0c81a973323147e"
+    },
+    {
+      "name": "CreativeCore_NEOFORGE_v2.13.43_mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/CreativeCore_NEOFORGE_v2.13.43_mc1.21.1.jar",
+      "sha1": "cf6864c94f36b24f5900b4ae0998b2bc44dc5c7b"
+    },
+    {
+      "name": "DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
+      "sha1": "df25e8cfe06917963778723a1d9a60610dd21bec"
+    },
+    {
+      "name": "DungeonsArise-1.21.1-2.1.68-release.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/DungeonsArise-1.21.1-2.1.68-release.jar",
+      "sha1": "c651339154da7b9e9cf47a80fdef22c4d59cad5c"
+    },
+    {
+      "name": "dynamictrees-neoforge-1.21.1-1.7.2.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/dynamictrees-neoforge-1.21.1-1.7.2.jar",
+      "sha1": "c16fae939c0f305af46ad585150a33565a06129e"
+    },
+    {
+      "name": "embeddium-1.0.15+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/embeddium-1.0.15+mc1.21.1.jar",
+      "sha1": "56063839172a000d079272794bad366f2ad4cbbd"
+    },
+    {
+      "name": "Explorify v1.6.5.mod.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/Explorify v1.6.5.mod.jar",
+      "sha1": "5fb28be29200a41b034e423d87823eb19ad651cd"
+    },
+    {
+      "name": "FarmersDelight-1.21.1-1.3.3.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/FarmersDelight-1.21.1-1.3.3.jar",
+      "sha1": "55ea87dec84a632690a748857db08a35941980b6"
+    },
+    {
+      "name": "Feature-Recycler-neoforge-2.0.0.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/Feature-Recycler-neoforge-2.0.0.jar",
+      "sha1": "1c14b70c4e1341d1b92b51da684529644c0ab5cb"
+    },
+    {
+      "name": "framework-neoforge-1.21.1-0.13.11.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/framework-neoforge-1.21.1-0.13.11.jar",
+      "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475"
+    },
+    {
+      "name": "furniture_mod_tools_refurbished-1.0.0-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/furniture_mod_tools_refurbished-1.0.0-neoforge-1.21.1.jar",
+      "sha1": "613a472a7485b99a63be3e9d79e3779022f54430"
+    },
+    {
+      "name": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "sha1": "e3d4bb80a06f619be989ab529d0cd4e33e076943"
+    },
+    {
+      "name": "gravestone-neoforge-1.21.1-1.0.40.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/gravestone-neoforge-1.21.1-1.0.40.jar",
+      "sha1": "97230b93af34ac6581ed36b0cc98f6b16b06c04e"
+    },
+    {
+      "name": "hourglass-1.21-1.3.0.0-beta1.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/hourglass-1.21-1.3.0.0-beta1.jar",
+      "sha1": "b69a0a99689c7e922ed8fc1f2932cf8113674dd5"
+    },
+    {
+      "name": "Incendium_1.21.x_v5.4.4.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/Incendium_1.21.x_v5.4.4.jar",
+      "sha1": "40da6da25ec45c4d88447733255e4281b6f22fef"
+    },
+    {
+      "name": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "sha1": "88ee316e68900080b017f60c12162e2731924cf8"
+    },
+    {
+      "name": "kotlinforforge-5.12.0-all.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/kotlinforforge-5.12.0-all.jar",
+      "sha1": "d10d062caf1aad9aec82d7852f2fee1781735c1f"
+    },
+    {
+      "name": "libIPN-neoforge-1.21.1-6.6.3.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/libIPN-neoforge-1.21.1-6.6.3.jar",
+      "sha1": "baab9e8cae3d2b77b5e172b5694e465ee9f30d4a"
+    },
+    {
+      "name": "neoculus-mc1.21.1-1.8.7.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/neoculus-mc1.21.1-1.8.7.jar",
+      "sha1": "561550dd5a4ca05bb31b90e50bc7194c263065ff"
+    },
+    {
+      "name": "Nullscape_1.21.x_v1.2.14.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/Nullscape_1.21.x_v1.2.14.jar",
+      "sha1": "ae8e1cbd5de6cf6f450bb44cd69cd284dad690dd"
+    },
+    {
+      "name": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "sha1": "71bd6de2b01441d92be1e109879b76b7750bd787"
+    },
+    {
+      "name": "railways-0.2.1+neoforge-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/railways-0.2.1+neoforge-mc1.21.1.jar",
+      "sha1": "f2d71927ef504b597a6c992d02118c1e6ee6e369"
+    },
+    {
+      "name": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "sha1": "6c209e6b755ff26218efd55aedf2dea49183d29b"
+    },
+    {
+      "name": "RoughlyEnoughItems-16.0.799-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/RoughlyEnoughItems-16.0.799-neoforge.jar",
+      "sha1": "58e3de0cd7d559a6caf924c25992382677bc03f9"
+    },
+    {
+      "name": "SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+      "sha1": "127e4a3e699dafebc512e1fa7983f245b49cb420"
+    },
+    {
+      "name": "sound-physics-remastered-neoforge-1.21.1-1.4.10.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/sound-physics-remastered-neoforge-1.21.1-1.4.10.jar",
+      "sha1": "48d0817ba80d733afc654d55a2d0cbba0815dbe8"
+    },
+    {
+      "name": "ToughAsNails-neoforge-1.21.1-10.1.0.13.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/ToughAsNails-neoforge-1.21.1-10.1.0.13.jar",
+      "sha1": "38046bbfcd35cb1eb2bd17d9a9c3428b9750a82a"
+    },
+    {
+      "name": "travelersbackpack-neoforge-1.21.1-10.1.38.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/travelersbackpack-neoforge-1.21.1-10.1.38.jar",
+      "sha1": "99394dd89892a7eb13650c15931568246ba74305"
+    },
+    {
+      "name": "twilightforest-1.21.1-4.8.3345-universal.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/twilightforest-1.21.1-4.8.3345-universal.jar",
+      "sha1": "9cfd4154928433e2f1f6cfc3deb48c284debb580"
+    },
+    {
+      "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0"
+    },
+    {
+      "name": "xaeroworldmap-neoforge-1.21.1-1.45.0.jar",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/mods/xaeroworldmap-neoforge-1.21.1-1.45.0.jar",
+      "sha1": "f243d6877ab32333f27bf27ad1e9eb600361e6aa"
+    }
+  ],
+  "shaders": [
+    {
+      "name": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "url": "https://raw.githubusercontent.com/alex3dlol-gif/mine/main/shaders/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "sha1": "ded6c8a98305f8aff90ef781e7585b33b8452cfd"
+    }
+  ],
+  "resourcepacks": []
+}
